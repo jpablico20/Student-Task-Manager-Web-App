@@ -1,0 +1,199 @@
+/* Login form container */
+form.login-form {
+    background: white;
+    padding: 30px;
+    margin: 100px auto;
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+}
+
+/* Input fields */
+form.login-form input[type="text"],
+form.login-form input[type="password"] {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Button styling */
+form.login-form button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+form.login-form button:hover {
+    background-color: #0056b3;
+}
+
+/* Error messages */
+p.error {
+    color: red;
+    margin: 0;
+    font-size: 0.9em;
+}
+
+
+/* Headings */
+h1, h2 {
+    text-align: center;
+    color: #333;
+}
+
+/* Links */
+a {
+    color: #007bff;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Forms */
+form.task-form {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 400px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form.task-form input[type="text"],
+form.task-form input[type="date"],
+form.task-form textarea,
+form.task-form select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+form.task-form button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+form.task-form button:hover {
+    background-color: #0056b3;
+}
+
+/* Search form */
+form.search-form {
+    width: 400px;
+    margin: 0 auto 20px;
+    display: flex;
+    gap: 10px;
+}
+
+form.search-form input[type="text"] {
+    flex: 1;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form.search-form button {
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: none;
+    background-color: #28a745;
+    color: white;
+    cursor: pointer;
+}
+
+form.search-form button:hover {
+    background-color: #218838;
+}
+
+/* Table styling */
+table.task-table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+table.task-table th, table.task-table td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+table.task-table th {
+    background-color: #007bff;
+    color: white;
+}
+
+table.task-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Centered card container */
+form.register-form {
+    background: white;
+    padding: 30px;
+    margin: 100px auto;
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+}
+
+/* Input fields */
+form.register-form input[type="text"],
+form.register-form input[type="password"] {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+    box-sizing: border-box;
+
+}
+
+/* Button styling */
+form.register-form button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+
+}
+
+form.register-form button:hover {
+    background-color: #0056b3;
+}
+
+/* Optional: small links/text inside the form */
+form.register-form p {
+    font-size: 0.9em;
+    margin: 10px 0 0 0;
+}
+
+
